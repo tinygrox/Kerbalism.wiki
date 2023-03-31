@@ -1,20 +1,20 @@
 ![KerbalismBanner]
+This is the Chinese wiki page of Kerbalism.
+Kerbalism 是坎巴拉太空计划的一个 mod，它为游戏增加了生存需求、辐射、部件故障和一个重做的科学点数收集系统。
 
-Kerbalism is a mod for Kerbal Space Program that alters the game to add life support, radiation, failures and an entirely new way of doing science.
+超越了原版只专注于常规的轨道力学操作，现在你能体验到全新的太空带来的全套工程设计挑战。Mod 的所有机制都可以在一定程度上进行配置，如果你不喜欢其中的某些机制，完全可以不用。Mod 的很大一部分是完全根据数据驱动的，所以你只需要一个文本编辑器和少量的浓缩咖啡就可以创建自己的游戏配置，又或者简单点，直接用其他玩家分享的配置文件就行。
 
-Go beyond the routine of orbital mechanics and experience the full set of engineering challenges that space has to offer. All mechanics can be configured to some degree, or even disabled if you don't like some of them. A big part of the mod is fully data-driven, so that you can create your own customized game play with only a text editor and a minimal amount of espresso. Or simply use a set of rules shared by other users.
+## 不要以为载具不在，它一直都在
 
-## All vessels, all the time
+与原版不一样，可观测宇宙（坎巴拉游玩场景的范围）并不是以当前载具为中心的半径为3公里的球体。 所有的计算模拟都包含已加载的载具和未加载的载具，无一例外。结合我们巧妙的近似值运算代码和普遍的常识，在游戏性能表现上完全可以接受。对游戏的性能影响很大程度上与载具的数量没有很强的关联性。
 
-Contrary to popular belief, the observable universe is not a sphere of a 3km radius centered around the active vessel. All mechanics are simulated for loaded and unloaded vessels alike, without exception. Acceptable performance was obtained by a mix of smart approximations and common sense. The performance impact on the game is by and large independent from the number of vessels.
+## 资源
 
-## Resources
+这不是你认为的那种经典的后滞型事件的资源模拟形式。消耗和产出的结果永远都是一致的，无论时间加速的速度多快或当前储存的容量多大。你为长期居住站或采矿基地建立的复杂的转换工序会很简单的成功运行。
 
-This isn't your classic post-facto resource simulation. Consumption and production work is coherent regardless of warp speed or storage capacity. Complex chains of transformations that you build for long-term life support or mining bases just work. 
+## 环境
 
-## Environment
-
-The environment of space is modeled in a simple yet effective way. Temperature is calculated using the direct solar flux, the indirect solar flux bouncing off from celestial bodies, and the radiative infrared cooling off their surfaces.
+宇宙环境是以一种简单而有效的方式建立的。温度是使用太阳的直接照射通量或天体反射的间接的太阳照射通量和天体表面直接发出的的红外冷却辐射来计算的。
 
 The simulation of the latter is especially interesting and able to reproduce good results for worlds with and without atmosphere. Radiation is implemented using an overlapping hierarchy of 3D zones, modeled and rendered using signed distance fields. These are used to simulate inner and outer belts, magnetosphere and even the heliopause. Solar weather is represented by Coronal Mass Ejection events, that happen sporadically, increase radiation and cause communication blackouts.
 
